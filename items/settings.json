@@ -151,7 +151,7 @@
                 "name": "Proving Grounds - Exclude"
             },
             {
-                "img": "images/settings/proving_grounds_include.png",
+                "img": "images/settings/setting_proving_grounds_include.png",
                 "codes": "proving_grounds_exclude, proving_grounds_exclude_off",
                 "inherit_codes": false,
                 "name": "Proving Grounds - Include"
