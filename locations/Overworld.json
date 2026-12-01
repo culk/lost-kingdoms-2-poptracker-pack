@@ -401,11 +401,11 @@
                     },
                     {
                         "name": "Dark Elf #1",
-                        "ref": "Bhashea Castle/Enemysanity/Group 6/Dark Elf #1"
+                        "ref": "Bhashea Castle/Enemysanity/Group 6 (1st Visit Only)/Dark Elf #1"
                     },
                     {
                         "name": "Dark Elf #2",
-                        "ref": "Bhashea Castle/Enemysanity/Group 6/Dark Elf #2"
+                        "ref": "Bhashea Castle/Enemysanity/Group 6 (1st Visit Only)/Dark Elf #2"
                     },
                     {
                         "name": "Death #6",
@@ -421,11 +421,11 @@
                     },
                     {
                         "name": "Stone Head #4",
-                        "ref": "Bhashea Castle/Enemysanity/Group 16/Stone Head #4"
+                        "ref": "Bhashea Castle/Enemysanity/Group 16 (1st Visit Only)/Stone Head #4"
                     },
                     {
                         "name": "Stone Head #5",
-                        "ref": "Bhashea Castle/Enemysanity/Group 16/Stone Head #5"
+                        "ref": "Bhashea Castle/Enemysanity/Group 16 (1st Visit Only)/Stone Head #5"
                     },
                     {
                         "name": "Stone Head #6",
@@ -453,15 +453,15 @@
                     },
                     {
                         "name": "Kitty Trap #3",
-                        "ref": "Bhashea Castle/Enemysanity/Group 12/Kitty Trap #3"
+                        "ref": "Bhashea Castle/Enemysanity/Group 12 (1st Visit Only)/Kitty Trap #3"
                     },
                     {
                         "name": "Kitty Trap #4",
-                        "ref": "Bhashea Castle/Enemysanity/Group 12/Kitty Trap #4"
+                        "ref": "Bhashea Castle/Enemysanity/Group 12 (1st Visit Only)/Kitty Trap #4"
                     },
                     {
                         "name": "Birdman #3",
-                        "ref": "Bhashea Castle/Enemysanity/Group 12/Birdman #3"
+                        "ref": "Bhashea Castle/Enemysanity/Group 12 (1st Visit Only)/Birdman #3"
                     },
                     {
                         "name": "Stone Head #7",
@@ -501,11 +501,11 @@
                     },
                     {
                         "name": "Death #10",
-                        "ref": "Bhashea Castle/Enemysanity/Group 17 (Place All Blades)/Death #10"
+                        "ref": "Bhashea Castle/Enemysanity/Group 17 (Place All Blades)/Death #10 (1st Visit Only)"
                     },
                     {
                         "name": "Death #11",
-                        "ref": "Bhashea Castle/Enemysanity/Group 17 (Place All Blades)/Death #11"
+                        "ref": "Bhashea Castle/Enemysanity/Group 17 (Place All Blades)/Death #11 (1st Visit Only)"
                     },
                     {
                         "name": "Demon Swordsman #1",
@@ -749,7 +749,7 @@
                     },
                     {
                         "name": "Card Throw Challenge",
-                        "ref": "Bhashea High Road/Card Throw Challenge/Reward"
+                        "ref": "Bhashea High Road/Card Throw Challenge/Reward (1st Visit Only)"
                     },
                     {
                         "name": "Chest Near Overlook",
@@ -933,11 +933,11 @@
                 "sections": [
                     {
                         "name": "Cart #1",
-                        "ref": "Bhashea High Road/Breaksanity/Near Horses/Cart #1"
+                        "ref": "Bhashea High Road/Breaksanity/Near Horses/Cart #1 (1st Visit Only)"
                     },
                     {
                         "name": "Wagon #1",
-                        "ref": "Bhashea High Road/Breaksanity/Near Horses/Wagon #1"
+                        "ref": "Bhashea High Road/Breaksanity/Near Horses/Wagon #1 (1st Visit Only)"
                     },
                     {
                         "name": "Tree #1",
@@ -4292,7 +4292,7 @@
                     },
                     {
                         "name": "Chest 3",
-                        "ref": "Royal Tower - Lower/Near Pillar/Chest 3"
+                        "ref": "Royal Tower - Lower/Near Pillar (1st Visit Only)/Chest 3"
                     },
                     {
                         "name": "Flight Chest 1",
@@ -4320,7 +4320,7 @@
                     },
                     {
                         "name": "Red Fairy Over Pillar",
-                        "ref": "Royal Tower - Lower/Near Pillar/Red Fairy Over Pillar"
+                        "ref": "Royal Tower - Lower/Near Pillar (1st Visit Only)/Red Fairy Over Pillar"
                     },
                     {
                         "name": "Red Fairy Chandelier",
@@ -4450,11 +4450,11 @@
                     },
                     {
                         "name": "Forcefield Chest 1",
-                        "ref": "Royal Tower - Middle/Forcefield Chest 1/"
+                        "ref": "Royal Tower - Middle/Forcefield Chest 1 (1st Visit Only)/"
                     },
                     {
                         "name": "Forcefield Chest 2",
-                        "ref": "Royal Tower - Middle/Forcefield Chest 2/"
+                        "ref": "Royal Tower - Middle/Forcefield Chest 2 (1st Visit Only)/"
                     },
                     {
                         "name": "Red Fairy Near Start",
@@ -5308,23 +5308,23 @@
                 "sections": [
                     {
                         "name": "Crate #1",
-                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates/Crate #1"
+                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates (1st Visit Only)/Crate #1"
                     },
                     {
                         "name": "Crate #2",
-                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates/Crate #2"
+                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates (1st Visit Only)/Crate #2"
                     },
                     {
                         "name": "Crate #3",
-                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates/Crate #3"
+                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates (1st Visit Only)/Crate #3"
                     },
                     {
                         "name": "Crate #4",
-                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates/Crate #4"
+                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates (1st Visit Only)/Crate #4"
                     },
                     {
                         "name": "Crate #5",
-                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates/Crate #5"
+                        "ref": "Runestone Caverns - Lower Chambers/Breaksanity/Crates (1st Visit Only)/Crate #5"
                     }
                 ],
                 "map_locations": [
@@ -5348,7 +5348,7 @@
                     },
                     {
                         "name": "Talk to Sol",
-                        "ref": "Runestone Caverns - Upper Chambers/Sol/Talk to Sol"
+                        "ref": "Runestone Caverns - Upper Chambers/Sol/Talk to Sol (1st Visit Only)"
                     },
                     {
                         "name": "Lower Chest 1",

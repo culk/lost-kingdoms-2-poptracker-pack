@@ -229,7 +229,6 @@
                     },
                     {
                         "name": "Vodianoi #4 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": ""
@@ -245,7 +244,6 @@
                     },
                     {
                         "name": "Vodianoi #5 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": ""
@@ -319,7 +317,6 @@
                             "^$can_fly",
                             "cerberus, [^$can_fly]"
                         ],
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": ""
@@ -336,7 +333,6 @@
                     {
                         "name": "Group 7 (1st Visit Only)",
                         "access_rules": ["^$can_fly"],
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Vodianoi #7"

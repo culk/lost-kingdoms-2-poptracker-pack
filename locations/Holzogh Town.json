@@ -356,7 +356,6 @@
                     },
                     {
                         "name": "Group 9 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Aggressor DX5 #7"
@@ -396,7 +395,6 @@
                     },
                     {
                         "name": "Group 11 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Aggressor DX5 #9"

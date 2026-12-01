@@ -394,8 +394,7 @@
                         ]
                     },
                     {
-                        "name": "Group 6",
-                        "visibility_rules": ["missable_locations_show"],
+                        "name": "Group 6 (1st Visit Only)",
                         "sections": [
                             {
                                 "name": "Dark Elf #1"
@@ -500,8 +499,7 @@
                         ]
                     },
                     {
-                        "name": "Group 12",
-                        "visibility_rules": ["missable_locations_show"],
+                        "name": "Group 12 (1st Visit Only)",
                         "sections": [
                             {
                                 "name": "Kitty Trap #3"
@@ -582,8 +580,7 @@
                         ]
                     },
                     {
-                        "name": "Group 16",
-                        "visibility_rules": ["missable_locations_show"],
+                        "name": "Group 16 (1st Visit Only)",
                         "sections": [
                             {
                                 "name": "Stone Head #4"
@@ -605,12 +602,10 @@
                         "access_rules": ["blade:4"],
                         "sections": [
                             {
-                                "name": "Death #10",
-                                "visibility_rules": ["missable_locations_show"]
+                                "name": "Death #10 (1st Visit Only)"
                             },
                             {
-                                "name": "Death #11",
-                                "visibility_rules": ["missable_locations_show"]
+                                "name": "Death #11 (1st Visit Only)"
                             },
                             {
                                 "name": "Demon Swordsman #1"

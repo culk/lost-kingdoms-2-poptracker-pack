@@ -24,8 +24,7 @@
                 "name": "Card Throw Challenge",
                 "sections": [
                     {
-                        "name": "Reward",
-                        "visibility_rules": ["missable_locations_show"]
+                        "name": "Reward (1st Visit Only)"
                     },
                     {
                         "name": "Tree #2",
@@ -187,7 +186,6 @@
                 "children": [
                     {
                         "name": "Group 1 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Porcupig #1"
@@ -203,7 +201,6 @@
                     },
                     {
                         "name": "Group 2 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Porcupig #2"
@@ -243,7 +240,6 @@
                     },
                     {
                         "name": "Group 4 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Man Trap #3"
@@ -316,7 +312,6 @@
                     },
                     {
                         "name": "Group 8 (2nd Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Kendarie Soldier #1"
@@ -415,7 +410,6 @@
                     },
                     {
                         "name": "Group 13 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Man Trap #4"
@@ -546,12 +540,10 @@
                         "name": "Near Horses",
                         "sections": [
                             {
-                                "name": "Wagon #1",
-                                "visibility_rules": ["missable_locations_show"]
+                                "name": "Wagon #1 (1st Visit Only)"
                             },
                             {
-                                "name": "Cart #1",
-                                "visibility_rules": ["missable_locations_show"]
+                                "name": "Cart #1 (1st Visit Only)"
                             },
                             {
                                 "name": "Tree #1"

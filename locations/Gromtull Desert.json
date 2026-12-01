@@ -176,7 +176,6 @@
             },
             {
                 "name": "Bottle Pickup (Before Rescue Jarvi)",
-                "visibility_rules": ["missable_locations_show"],
                 "sections": [
                     {
                         "name": ""
@@ -417,7 +416,6 @@
                     },
                     {
                         "name": "Group 11 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Pixie #1"

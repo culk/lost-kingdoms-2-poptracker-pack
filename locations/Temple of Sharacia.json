@@ -249,12 +249,10 @@
                         "name": "Group 1",
                         "sections": [
                             {
-                                "name": "Efreet #1 (1st Visit Only)",
-                                "visibility_rules": ["missable_locations_show"]
+                                "name": "Efreet #1 (1st Visit Only)"
                             },
                             {
-                                "name": "Efreet #2 (1st Visit Only)",
-                                "visibility_rules": ["missable_locations_show"]
+                                "name": "Efreet #2 (1st Visit Only)"
                             },
                             {
                                 "name": "Fire Gargoyle #1"
@@ -303,7 +301,6 @@
                     },
                     {
                         "name": "Group 4 (1st Visit Only, Left Side Stairs)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Efreet #3"

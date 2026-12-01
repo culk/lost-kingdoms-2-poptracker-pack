@@ -645,7 +645,6 @@
                     {
                         "name": "Group 5 (1st Visit Only)",
                         "access_rules": ["^$can_booster_jump"],
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Caterpoker #2"
@@ -753,12 +752,10 @@
                         "access_rules": ["^$can_booster_jump"],
                         "sections": [
                             {
-                                "name": "Catoblepas #2 (1st Visit Only)",
-                                "visibility_rules": ["missable_locations_show"]
+                                "name": "Catoblepas #2 (1st Visit Only)"
                             },
                             {
-                                "name": "Gnome #5 (1st Visit Only)",
-                                "visibility_rules": ["missable_locations_show"]
+                                "name": "Gnome #5 (1st Visit Only)"
                             }
                         ],
                         "map_locations": [

@@ -111,7 +111,6 @@
                 "name": "Stranger (Before Place All Runestones)",
                 "chest_unopened_img": "/images/items/enemy_close.png",
                 "chest_opened_img": "/images/items/enemy_open.png",
-                "visibility_rules": ["missable_locations_show"],
                 "sections": [
                     {
                         "name": "Runestone Pickup",

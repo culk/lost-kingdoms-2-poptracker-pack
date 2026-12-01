@@ -394,7 +394,6 @@
                     },
                     {
                         "name": "Group 13 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Flayer Spawn #7"
@@ -410,7 +409,6 @@
                     },
                     {
                         "name": "Group 14 (1st Visit Only)",
-                        "visibility_rules": ["missable_locations_show"],
                         "sections": [
                             {
                                 "name": "Flayer Spawn #8"
@@ -531,10 +529,10 @@
                 "name": "Breaksanity",
                 "chest_unopened_img": "/images/items/breakable_close.png",
                 "chest_opened_img": "/images/items/breakable_open.png",
-                "visibility_rules": ["breaksanity, missable_locations_show"],
+                "visibility_rules": ["breaksanity"],
                 "children": [
                     {
-                        "name": "Crates",
+                        "name": "Crates (1st Visit Only)",
                         "sections": [
                             {"name": "Crate #1"},
                             {"name": "Crate #2"},
