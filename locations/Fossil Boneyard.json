@@ -1103,21 +1103,6 @@
                                 "y": 868
                             }
                         ]
-                    },
-                    {
-                        "name": "Breakables Past Amber Dragon",
-                        "access_rules": ["^$can_booster_jump"],
-                        "sections": [
-                            {"name": "Tree #21"},
-                            {"name": "Tree #24"}
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Fossil Boneyard",
-                                "x": 743,
-                                "y": 867
-                            }
-                        ]
                     }
                 ]
             }

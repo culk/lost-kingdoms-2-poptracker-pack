@@ -395,6 +395,25 @@
                                 "y": 548
                             }
                         ]
+                    },
+                    {
+                        "name": "Group 13 (Return After Level End)",
+                        "access_rules": ["blue_key, red_key"],
+                        "sections": [
+                            {
+                                "name": "Mandragora #3"
+                            },
+                            {
+                                "name": "Aggressor GL2 #9"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "Kendarie Fortress",
+                                "x": 436,
+                                "y": 645
+                            }
+                        ]
                     }
                 ]
             },
