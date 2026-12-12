@@ -346,6 +346,10 @@
                     {
                         "name": "Red Fairy Wall Break Rubble",
                         "ref": "Bhashea Castle/Break Through Walls Room/Red Fairy in Rubble"
+                    },
+                    {
+                        "name": "Demon Swordsman Card",
+                        "ref": "Bhashea Castle/Demon Swordsman (Place All Blades)/Demon Swordsman Card"
                     }
                 ],
                 "map_locations": [
@@ -509,7 +513,7 @@
                     },
                     {
                         "name": "Demon Swordsman #1",
-                        "ref": "Bhashea Castle/Enemysanity/Group 17 (Place All Blades)/Demon Swordsman #1"
+                        "ref": "Bhashea Castle/Demon Swordsman (Place All Blades)/Enemysanity - Demon Swordsman #1"
                     },
                     {
                         "name": "Birdman #5",
@@ -545,7 +549,7 @@
                     },
                     {
                         "name": "Demon Swordsman",
-                        "ref": "Bhashea Castle/Enemysanity Light/Demon Swordsman (Place All Blades)/"
+                        "ref": "Bhashea Castle/Demon Swordsman (Place All Blades)/Enemysanity - Demon Swordsman"
                     }
                 ],
                 "map_locations": [

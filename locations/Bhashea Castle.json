@@ -298,6 +298,34 @@
                 ]
             },
             {
+                "name": "Demon Swordsman (Place All Blades)",
+                "access_rules": ["blade:4"],
+                "sections": [
+                    {
+                        "name": "Demon Swordsman Card"
+                    },
+                    {
+                        "name": "Enemysanity - Demon Swordsman #1",
+                        "chest_unopened_img": "/images/items/enemy_close.png",
+                        "chest_opened_img": "/images/items/enemy_open.png",
+                        "visibility_rules": ["enemysanity"]
+                    },
+                    {
+                        "name": "Enemysanity - Demon Swordsman",
+                        "chest_unopened_img": "/images/items/enemy_close.png",
+                        "chest_opened_img": "/images/items/enemy_open.png",
+                        "visibility_rules": ["enemysanity_light"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Bhashea Castle",
+                        "x": 332,
+                        "y": 531
+                    }
+                ]
+            },
+            {
                 "name": "Enemysanity",
                 "chest_unopened_img": "/images/items/enemy_close.png",
                 "chest_opened_img": "/images/items/enemy_open.png",
@@ -606,9 +634,6 @@
                             },
                             {
                                 "name": "Death #11 (1st Visit Only)"
-                            },
-                            {
-                                "name": "Demon Swordsman #1"
                             }
                         ],
                         "map_locations": [
@@ -718,22 +743,6 @@
                                 "map": "Bhashea Castle",
                                 "x": 647,
                                 "y": 433
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Demon Swordsman (Place All Blades)",
-                        "access_rules": ["blade:4"],
-                        "sections": [
-                            {
-                                "name": ""
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Bhashea Castle",
-                                "x": 332,
-                                "y": 531
                             }
                         ]
                     }

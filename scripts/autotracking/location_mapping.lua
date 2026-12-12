@@ -177,6 +177,7 @@ LOCATION_MAPPING = {
 	[175] = {"@Fairy House/Collect Red Fairies/100 Fairies"},
 	[176] = {"@Krasheen Mountains/Sealed Black Dragon/Birdman Card"},
 	[177] = {"@Plains of Rowahl/Royal Vault/God of Destruction Card"},
+	[178] = {"@Bhashea Castle/Demon Swordsman (Place All Blades)/Demon Swordsman Card"},
 
 	-- Fairysanity locations
 	[10001] = {"@Noblemans Residence/Red Fairy Sculpture/"},
@@ -1031,7 +1032,7 @@ LOCATION_MAPPING = {
     [60966] = {"@Bhashea Castle/Steel Skeleton/Enemysanity - Steel Skeleton #1"},
 	[60416] = {"@Bhashea Castle/Enemysanity/Group 17 (Place All Blades)/Death #10 (1st Visit Only)"},
 	[60417] = {"@Bhashea Castle/Enemysanity/Group 17 (Place All Blades)/Death #11 (1st Visit Only)"},
-	[60418] = {"@Bhashea Castle/Enemysanity/Group 17 (Place All Blades)/Demon Swordsman #1"},
+	[60418] = {"@Bhashea Castle/Demon Swordsman (Place All Blades)/Enemysanity - Demon Swordsman #1"},
 	[60419] = {"@Bhashea Castle/Enemysanity/Group 18 (Return After All Blades)/Birdman #5"},
 	[60420] = {"@Bhashea Castle/Enemysanity/Group 18 (Return After All Blades)/Birdman #6"},
 	[60421] = {"@Isamat Urbur/Enemysanity/Group 1/Puppet Master #1"},
@@ -1694,7 +1695,7 @@ LOCATION_MAPPING = {
     [70139] = {"@Proving Grounds/Enemysanity Light/Floor 13/Room 4/Pazuzu"},
     [70140] = {"@Proving Grounds/Enemysanity Light/Floor 14/Room 1 (Enter Right Side)/Green Dragon"},
     [70141] = {"@Proving Grounds/Enemysanity Light/Floor 7/Room 2/Blue Mold"},
-    [70142] = {"@Bhashea Castle/Enemysanity Light/Demon Swordsman (Place All Blades)/"},
+    [70142] = {"@Bhashea Castle/Demon Swordsman (Place All Blades)/Enemysanity - Demon Swordsman"},
     [70143] = {"@Fossil Boneyard/Enemysanity Light/Amber Dragon/", "@Proving Grounds/Enemysanity Light/Floor 14/Room 3/Amber Dragon"},
     [70144] = {"@Bhashea High Road/Enemysanity Light/Porcupig/"},
     [70145] = {"@Proving Grounds/Enemysanity Light/Floor 17/Room 2/Golden Porcupig"},
